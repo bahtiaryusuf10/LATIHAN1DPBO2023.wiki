@@ -1,0 +1,5 @@
+![Insert_Data_1](https://user-images.githubusercontent.com/100776170/219057043-8bf262c2-bfdc-49ca-aa56-af1183c8b1f3.png)
+![Update_Data_2](https://user-images.githubusercontent.com/100776170/219057135-57f2388c-25b6-40ba-a41a-1faaf7ca5d13.png)
+![Daftar_Setelah_Update_3](https://user-images.githubusercontent.com/100776170/219057163-b4e2a973-48b4-43fe-91ad-82c318baa013.png)
+![Delete_Data_4](https://user-images.githubusercontent.com/100776170/219057178-412e112a-46d0-4561-bd78-3bdc215abf39.png)
+![Daftar_Setelah_Delete_5](https://user-images.githubusercontent.com/100776170/219057205-15f22d56-a15a-4095-aa93-bb712833b4b7.png)
